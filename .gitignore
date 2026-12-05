@@ -1,0 +1,20 @@
+# ---- Large data files (pushed as .zip instead, GitHub blocks files over 100 MB) ----
+raw_data/credit_risk_applicants.csv
+raw_data/credit_risk_previous_loans.csv
+clean_data/*.csv
+
+# ---- Personal study notes (not part of the submission) ----
+Viva_Notes_*.pdf
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- Python ----
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ---- Editor / OS ----
+.vscode/
+.DS_Store
