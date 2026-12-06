@@ -6,6 +6,9 @@ clean_data/*.csv
 # ---- Personal study notes (not part of the submission) ----
 Viva_Notes_*.pdf
 
+# ---- Keynote working file (the .pptx export is the one shared) ----
+*.key
+
 # ---- Jupyter ----
 .ipynb_checkpoints/
 

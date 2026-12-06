@@ -30,6 +30,7 @@ GitHub does not accept files larger than 100 MB, so the two large raw files and 
 │   ├── 02_EDA.ipynb
 │   └── 03_Hypothesis_Testing.ipynb
 ├── Credit_Risk_Analysis_Report.pdf    # the full project report
+├── Credit_Risk_Presentation.pptx      # 13-slide presentation of the findings
 ├── Problem Statement.docx             # the original case study brief
 ├── requirements.txt
 └── README.md
